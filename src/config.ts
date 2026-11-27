@@ -27,7 +27,7 @@ const ADRESSE_AUS_UMGEBUNG =
 export const SITE_URL = (ADRESSE_AUS_UMGEBUNG || 'https://case-irsina.it').replace(/\/+$/, '');
 
 /** Kontaktadresse fuer Eigentuemer und Interessenten. */
-export const MAIL = 'michele.mangieri@gmail.com';
+export const MAIL = 'info@case-irsina.it';
 
 /** Name des Betreibers, erscheint im Impressum und in den strukturierten Daten. */
 export const BETREIBER = 'Michele Mangieri';
